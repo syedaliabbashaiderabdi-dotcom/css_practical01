@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MARVELOUSCODEOPS</title>
+  <style>
+    /* Global Styling */
+    body {
+      font-family: "Poppins", Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #c8d2db;
+      color: #2c3e50;
+      font-size: 14px;
+    }
+
+    /* Header + Navbar Container */
+    header {
+      background-color: #1a252f;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 40px;
+      box-shadow: 0px 3px 8px rgba(0,0,0,0.2);
+    }
+
+    /* Logo Styling */
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo img {
+      width: 55px;
+      height: 55px;
+      border-radius: 50%;
+    }
+
+    /* Heading Font Different */
+    .logo-text h1 {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; /* Different font for heading */
+      font-size: 1.8rem;
+      letter-spacing: 2px;
+      margin: 0;
+    }
+
+    /* Navbar Styling */
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      gap: 5px;
+    }
+
+    nav ul li {
+      margin: 0;
+    }
+
+    nav ul li a {
+      display: block;
+      padding: 10px 16px;
+      text-decoration: none;
+      color: white;
+      font-size: 1rem; /* Arranged font size */
+      font-weight: 500;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    nav ul li a:hover {
+      background-color: #2fd8b6;
+      color: #1a252f;
+      border-radius: 6px;
+    }
+
+    /* Footer Styling */
+    footer {
+      background-color: #1a252f;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    footer nav ul {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 15px;
+      gap: 10px;
+    }
+
+    footer nav ul li {
+      margin: 0;
+    }
+
+    footer nav ul li a {
+      color: rgb(211, 200, 200);
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+
+    footer nav ul li a:hover {
+      color: #418376;
+    }
+  </style>
+</head>
+<body>
+    <header>
+      <!-- Left Logo -->
+      <div class="logo">
+        <img src="logo.png" alt="MARVELOUSCODEOPS" />
+        <div class="logo-text">
+          <h1>MARVELOUSCODEOPS</h1>
+        </div>
+      </div>
+
+      <!-- Navbar -->
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About us</a></li>
+          <li><a href="#articles">Recent Articles</a></li>
+          <li><a href="#email">Email</a></li>
+          <li><a href="#resources">Resources</a></li>
+          <li><a href="#links">Links</a></li>
+          <li><a href="#contact">Contact us</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+  <!-- Welcome Section -->
+  <section id="welcome" class="welcome-section">
+    <h2>Welcome to MARVELOUSCODEOPS</h2>
+    <p>
+      At MARVELOUSCODEOPS, we build more than just software — we engineer intelligent,
+      scalable, and secure digital solutions that help businesses grow smarter.
+    </p>
+    <ul class="services-list">
+      <li>
+        <h3>Professional Web Development Services</h3>
+        <img src="web-development1.png" alt="Professional web development services" width="150" height="150" />
+        <p>
+          We create responsive, user-friendly websites that help establish your online
+          presence and attract customers.
+        </p>
+      </li>
+      <li>
+        <h3>Comprehensive Digital Marketing Solutions</h3>
+        <img src="digital-marketing-company.jpeg" alt="Comprehensive digital marketing solutions" width="200" />
+        <p>
+          Our team develops effective marketing campaigns to increase your brand visibility
+          and customer engagement.
+        </p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- Recent Articles Section -->
+  <section id="articles" class="articles-section">
+    <h2>Recent Articles</h2>
+    <form action="/submit" method="post" class="article-form">
+      <label for="username">Username:</label><br />
+      <input type="text" id="username" name="username" required />
+      <br /><br />
+
+      <label for="password">Password:</label><br />
+      <input type="password" id="password" name="password" required />
+      <br /><br />
+
+      <label>Gender:</label><br />
+      <input type="radio" id="male" name="gender" value="male" />
+      <label for="male">Male</label>
+      <input type="radio" id="female" name="gender" value="female" />
+      <label for="female">Female</label>
+      <br /><br />
+
+      <input type="submit" value="Submit" />
+    </form>
+  </section>
+</main>
+
+<!-- Footer -->
+<footer>
+  <img src="logo.png" alt="Company Logo" width="100" />
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About us</a></li>
+      <li><a href="#articles">Recent Articles</a></li>
+      <li><a href="#email">Email</a></li>
+      <li><a href="#resources">Resources</a></li>
+      <li><a href="#links">Links</a></li>
+      <li><a href="#contact">Contact us</a></li>
+    </ul>
+  </nav>
+  <p>© 2023 MARVELOUSCODEOPS. All rights reserved.</p>
+</footer>
+</body>
+</html>
